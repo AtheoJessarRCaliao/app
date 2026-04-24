@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ImpaStay connects tenants and property owners through seamless booking, communication, and smart rental operations." />
+  <title>ImpaStay | Rental & Property Management Ecosystem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-smooth-scroll="true" tabindex="0">
+  <header class="site-header fixed-top">
+    <nav id="mainNav" class="navbar navbar-expand-lg">
+      <div class="container-xl">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+          <img src="Assets/SYSTEMLOGOBackgroundRemoved.png" alt="ImpaStay logo" class="brand-logo" loading="lazy" />
+          <span>ImpaStay</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navLinks">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#showcase">App</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#map">Map</a></li>
+            <li class="nav-item"><a class="nav-link" href="#analytics">Analytics</a></li>
+            <li class="nav-item"><a class="nav-link" href="#communication">Communication</a></li>
+            <li class="nav-item ms-lg-2">
+              <button id="themeToggle" class="btn btn-sm btn-theme" type="button" aria-label="Toggle dark mode">
+                <i class="bi bi-moon-stars"></i>
+                <span>Theme</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section section">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-gradient" aria-hidden="true"></div>
+      <div class="container-xl hero-content">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <span class="pill">Property Rental + Smart Operations</span>
+            <h1>Find Your Perfect Stay with ImpaStay</h1>
+            <p class="lead-text">A complete rental and property management platform connecting tenants and property owners through seamless booking, communication, and smart management tools.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#map" class="btn btn-primary btn-lg">Explore Properties</a>
+              <a href="#analytics" class="btn btn-outline-light btn-lg">Become a Host</a>
+            </div>
+            <div class="hero-kpis mt-5">
+              <article>
+                <h3>42K+</h3>
+                <p>Monthly Bookings</p>
+              </article>
+              <article>
+                <h3>15K+</h3>
+                <p>Active Properties</p>
+              </article>
+              <article>
+                <h3>96%</h3>
+                <p>Tenant Satisfaction</p>
+              </article>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="floating-phones parallax-wrap">
+              <article class="phone-card card-a glass-card float-slow">
+                <p class="screen-label">Home Feed</p>
+                <img src="Assets/w3.jpg" alt="ImpaStay home feed screen" loading="eager" fetchpriority="high" />
+              </article>
+              <article class="phone-card card-b glass-card float-fast">
+                <p class="screen-label">Booking</p>
+                <img src="Assets/w1.jpg" alt="ImpaStay booking screen" loading="eager" />
+              </article>
+              <article class="phone-card card-c glass-card float-slow">
+                <p class="screen-label">Messaging</p>
+                <img src="Assets/w2.jpg" alt="ImpaStay messaging screen" loading="eager" />
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section features-section">
+      <div class="container-xl">
+        <div class="section-heading reveal-up feature-heading">
+          <p class="eyebrow">Feature Ecosystem</p>
+          <h2>Built for Tenants and Property Owners</h2>
+          <p class="section-text">Two focused product tracks keep discovery simple for tenants and day-to-day operations efficient for property owners.</p>
+        </div>
+        <div class="feature-layout">
+          <section class="feature-column feature-column--tenant" aria-labelledby="tenantFeaturesTitle">
+            <div class="feature-column__header reveal-up">
+              <div>
+                <p class="feature-kicker">Tenant Experience</p>
+                <h3 class="group-title" id="tenantFeaturesTitle">Tenant Features</h3>
+                <p class="feature-copy">Find, compare, book, and coordinate every stay from one streamlined flow.</p>
+              </div>
+              <ul class="feature-meta" aria-label="Tenant feature summary">
+                <li><strong>6</strong><span>core tools</span></li>
+                <li><strong>15</strong><span>tenant screens</span></li>
+              </ul>
+            </div>
+            <div class="feature-3d-carousel reveal-up" aria-label="Tenant feature 3D rolling collage">
+              <div class="feature-3d-stage">
+                <div class="feature-3d-track" id="tenant3dTrack">
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q1.jpg" alt="Tenant workflow visual 1" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q2.jpg" alt="Tenant workflow visual 2" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q3.jpg" alt="Tenant workflow visual 3" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q4.jpg" alt="Tenant workflow visual 4" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q5.jpg" alt="Tenant workflow visual 5" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q6.jpg" alt="Tenant workflow visual 6" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q7.jpg" alt="Tenant workflow visual 7" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q8.jpg" alt="Tenant workflow visual 8" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q9.jpg" alt="Tenant workflow visual 9" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q10.jpg" alt="Tenant workflow visual 10" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q11.jpg" alt="Tenant workflow visual 11" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q12.jpg" alt="Tenant workflow visual 12" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q13.jpg" alt="Tenant workflow visual 13" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q14.jpg" alt="Tenant workflow visual 14" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/tenant/q15.jpg" alt="Tenant workflow visual 15" loading="lazy" /></figure>
+                </div>
+              </div>
+            </div>
+            <div class="feature-grid">
+              <article class="feature-card reveal-up"><i class="bi bi-search-heart"></i><h4>Property Discovery</h4><p>Browse curated listings with filters for location, amenities, and stay type.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-geo-alt"></i><h4>Interactive Maps</h4><p>See neighborhoods, nearby essentials, and travel-time context on the map.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-person-vcard"></i><h4>Personalized User Profiles</h4><p>Keep saved homes, booking history, and stay preferences in one profile.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-shield-check"></i><h4>Secure Booking System</h4><p>Confirm stays through verified listings and protected payment flows.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-chat-dots"></i><h4>Real-time Messaging</h4><p>Chat with owners instantly for approvals, support, and arrival details.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-graph-up-arrow"></i><h4>Dynamic Room Pricing</h4><p>See live pricing updates based on demand, season, and availability.</p></article>
+            </div>
+          </section>
+          <section class="feature-column feature-column--owner" aria-labelledby="ownerFeaturesTitle">
+            <div class="feature-column__header reveal-up">
+              <div>
+                <p class="feature-kicker">Owner Operations</p>
+                <h3 class="group-title" id="ownerFeaturesTitle">Owner Features</h3>
+                <p class="feature-copy">Manage listings, bookings, communication, and revenue from one control layer.</p>
+              </div>
+              <ul class="feature-meta" aria-label="Owner feature summary">
+                <li><strong>6</strong><span>host tools</span></li>
+                <li><strong>13</strong><span>owner screens</span></li>
+              </ul>
+            </div>
+            <div class="feature-3d-carousel reveal-up" aria-label="Owner feature 3D rolling collage">
+              <div class="feature-3d-stage">
+                <div class="feature-3d-track" id="owner3dTrack">
+                  <figure class="feature-3d-item"><img src="Assets/owner/z1.jpg" alt="Owner workflow visual 1" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z2.jpg" alt="Owner workflow visual 2" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z3.jpg" alt="Owner workflow visual 3" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z4.jpg" alt="Owner workflow visual 4" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z5.jpg" alt="Owner workflow visual 5" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z6.jpg" alt="Owner workflow visual 6" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z7.jpg" alt="Owner workflow visual 7" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z8.jpg" alt="Owner workflow visual 8" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z9.jpg" alt="Owner workflow visual 9" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z10.jpg" alt="Owner workflow visual 10" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z11.jpg" alt="Owner workflow visual 11" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z12.jpg" alt="Owner workflow visual 12" loading="lazy" /></figure>
+                  <figure class="feature-3d-item"><img src="Assets/owner/z13.jpg" alt="Owner workflow visual 13" loading="lazy" /></figure>
+                </div>
+              </div>
+            </div>
+            <div class="feature-grid">
+              <article class="feature-card reveal-up"><i class="bi bi-building-gear"></i><h4>Property Listing Management</h4><p>Refresh photos, descriptions, rates, and house rules from one place.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-journal-check"></i><h4>Booking Management</h4><p>Track reservations, approvals, and cancellations in a single dashboard.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-calendar-week"></i><h4>Calendar Synchronization</h4><p>Keep calendars aligned across channels to avoid overlap and missed nights.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-chat-square-heart"></i><h4>Real-time Guest Communication</h4><p>Reply faster with organized conversations and smart response workflows.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-bar-chart-line"></i><h4>Analytics Dashboard</h4><p>Monitor occupancy, revenue trends, and growth opportunities in real time.</p></article>
+              <article class="feature-card reveal-up"><i class="bi bi-cash-stack"></i><h4>Occupancy &amp; Earnings Reports</h4><p>Export portfolio performance and earnings insights whenever you need them.</p></article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="section showcase-section">
+      <div class="container-xl">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">Mobile Experience</p>
+          <h2>Designed for Every Moment of the Rental Journey</h2>
+        </div>
+        <div class="showcase-shell reveal-up">
+          <button class="carousel-btn prev" id="prevSlide" aria-label="Previous mobile screen"><i class="bi bi-chevron-left"></i></button>
+          <div class="showcase-track" id="showcaseTrack" aria-live="polite">
+            <article class="showcase-slide is-active">
+              <span>E1: Home Feed</span>
+              <img src="Assets/e1.jpg" alt="Home feed screenshot" class="showcase-preview" loading="lazy" />
+            </article>
+            <article class="showcase-slide">
+              <span>E2: Property Details</span>
+              <img src="Assets/e2.jpg" alt="Property details screenshot" class="showcase-preview" loading="lazy" />
+            </article>
+            <article class="showcase-slide">
+              <span>E3: Booking Page</span>
+              <img src="Assets/e3.jpg" alt="Booking page screenshot" class="showcase-preview" loading="lazy" />
+            </article>
+            <article class="showcase-slide">
+              <span>E4: Chat System</span>
+              <img src="Assets/e4.jpg" alt="Chat system screenshot" class="showcase-preview" loading="lazy" />
+            </article>
+            <article class="showcase-slide">
+              <span>E5: Analytics Dashboard</span>
+              <img src="Assets/e5.jpg" alt="Analytics dashboard screenshot" class="showcase-preview" loading="lazy" />
+            </article>
+          </div>
+          <button class="carousel-btn next" id="nextSlide" aria-label="Next mobile screen"><i class="bi bi-chevron-right"></i></button>
+        </div>
+        <div class="motion-placeholders mt-4">
+          <article class="motion-card reveal-up">
+            <div class="lottie-orb" aria-hidden="true"></div>
+            <h3>Smart Match Animation</h3>
+            <p>Lottie-style motion placeholder representing AI-powered tenant-to-property matching.</p>
+          </article>
+          <article class="motion-card reveal-up">
+            <div class="lottie-orb lottie-orb-alt" aria-hidden="true"></div>
+            <h3>Booking Sync Animation</h3>
+            <p>Lottie-style loop showcasing booking updates and host calendar synchronization.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="map" class="section map-section">
+      <div class="container-xl">
+        <div class="row align-items-start gy-4">
+          <div class="col-lg-5 reveal-up">
+            <p class="eyebrow">Location Discovery</p>
+            <h2>Find Rentals Through Smart Map-Based Search</h2>
+            <p class="section-text">ImpaStay makes property discovery effortless with location-first browsing. Integrate Google Maps API to display live property pins, nearby attractions, and commute context for better booking decisions.</p>
+          </div>
+          <div class="col-lg-7 reveal-up">
+            <div class="map-mock parallax-map">
+              <iframe
+                title="ImpaStay location discovery map"
+                src="https://www.google.com/maps?q=Tagaytay%20City%20Philippines&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <p class="map-note">Google Maps embed placeholder can be replaced with full Google Maps API + dynamic property pins.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+      <div class="container-xl">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">Property Visuals</p>
+          <h2>Explore the ImpaStay Property Collection</h2>
+          <p class="section-text">Browse a more organized snapshot of the stays tenants can expect, from standout exteriors to warm, functional interiors.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--hero reveal-up">
+            <img src="Assets/67.jpg" alt="Luxury rental exterior" loading="lazy" />
+            <figcaption>
+              <span class="gallery-card__tag">Signature View</span>
+              <h3>Premium Exterior</h3>
+              <p>Elevated curb appeal and welcoming outdoor presentation for first impressions that convert.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card gallery-card--interior reveal-up">
+            <img src="Assets/1.jpg" alt="Modern rental interior" loading="lazy" />
+            <figcaption>
+              <span class="gallery-card__tag">Interior Design</span>
+              <h3>Curated Interiors</h3>
+              <p>Modern styling, balanced light, and polished finishes across the main living spaces.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card gallery-card--comfort reveal-up">
+            <img src="Assets/2.jpg" alt="Comfort-focused apartment space" loading="lazy" />
+            <figcaption>
+              <span class="gallery-card__tag">Guest Comfort</span>
+              <h3>Comfort Living</h3>
+              <p>Layouts designed to feel relaxed, practical, and easy to settle into for everyday stays.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card gallery-card--flex reveal-up">
+            <img src="Assets/12.jpg" alt="Stylish short-stay room" loading="lazy" />
+            <figcaption>
+              <span class="gallery-card__tag">Stay Options</span>
+              <h3>Flexible Stay Options</h3>
+              <p>Stylish room setups that support short visits, longer bookings, and different guest needs.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="analytics" class="section analytics-section">
+      <div class="container-xl">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">Host Operations</p>
+          <h2>Analytics and Management in One Intelligent Dashboard</h2>
+        </div>
+        <div class="analytics-layout">
+          <article class="dashboard-panel glass-card reveal-up">
+            <header>
+              <h3>Occupancy Insights</h3>
+              <span>This Month</span>
+            </header>
+            <div class="bar-chart">
+              <div style="--h: 58%"></div>
+              <div style="--h: 72%"></div>
+              <div style="--h: 67%"></div>
+              <div style="--h: 81%"></div>
+              <div style="--h: 78%"></div>
+              <div style="--h: 89%"></div>
+              <div style="--h: 85%"></div>
+            </div>
+            <div class="stats-row">
+              <p><strong>89%</strong> Occupancy</p>
+              <p><strong>$48.2K</strong> Earnings</p>
+            </div>
+          </article>
+          <article class="dashboard-panel glass-card reveal-up">
+            <header>
+              <h3>Booking Analytics</h3>
+              <span>Live</span>
+            </header>
+            <ul class="metric-list">
+              <li><span>New Bookings</span><strong>248</strong></li>
+              <li><span>Average Stay</span><strong>4.6 Nights</strong></li>
+              <li><span>Response Rate</span><strong>98%</strong></li>
+              <li><span>Cancellation Risk</span><strong>Low</strong></li>
+            </ul>
+            <div class="line-chart" aria-hidden="true"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="communication" class="section communication-section">
+      <div class="container-xl">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6 reveal-up">
+            <p class="eyebrow">Real-Time Communication</p>
+            <h2>Keep Guests and Hosts Connected Instantly</h2>
+            <p class="section-text">ImpaStay messaging keeps every conversation clear, searchable, and secure. Coordinate check-ins, payment confirmations, and support requests in real time without switching tools.</p>
+          </div>
+          <div class="col-lg-6 reveal-up">
+            <div class="chat-preview glass-card">
+              <p class="bubble tenant">Hi! Is early check-in available?</p>
+              <p class="bubble host">Yes, you can check in at 11:30 AM. I have updated your booking details.</p>
+              <p class="bubble tenant">Perfect, thank you! Looking forward to the stay.</p>
+              <p class="bubble host">Great. I also shared parking access instructions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="section cta-section">
+      <div class="container-xl reveal-up">
+        <div class="cta-card glass-card">
+          <h2>Start Your Rental Journey Today</h2>
+          <p>Whether you are searching for the perfect place to stay or managing rental properties, ImpaStay provides everything you need in one platform.</p>
+          <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+            <a href="#" class="btn btn-primary btn-lg">Get Started</a>
+            <a href="#" class="btn btn-light btn-lg" id="openDownloadModal">Download App</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-sticky-cta" role="complementary" aria-label="Quick actions">
+    <a href="#map" class="btn btn-primary">Explore</a>
+    <a href="#cta" class="btn btn-light">Get Started</a>
+  </div>
+
+  <!-- Download App Modal -->
+  <div class="modal fade" id="downloadModal" tabindex="-1" aria-labelledby="downloadModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-card">
+        <div class="modal-header">
+          <h5 class="modal-title" id="downloadModalLabel">Download ImpaStay App</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-center mb-4">Choose your app version:</p>
+          <div class="d-grid gap-3">
+            <a href="download/Owner.apk" class="btn btn-primary btn-lg" id="downloadOwner" download="ImpaStay-Owner.apk">
+              <i class="bi bi-building-gear me-2"></i>
+              Download Owner App
+              <small class="d-block opacity-75">Manage your rental properties</small>
+            </a>
+            <a href="download/Customer.apk" class="btn btn-outline-primary btn-lg" id="downloadCustomer" download="ImpaStay-Customer.apk">
+              <i class="bi bi-house-heart me-2"></i>
+              Download Customer App
+              <small class="d-block opacity-75">Find and book rentals</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="footer-grid">
+        <section>
+          <h3>ImpaStay</h3>
+          <p>Premium rental discovery and property operations for modern tenants and hosts.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </section>
+        <section>
+          <h4>About</h4>
+          <a href="#">Company</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </section>
+        <section>
+          <h4>Features</h4>
+          <a href="#features">Tenant Tools</a>
+          <a href="#analytics">Host Dashboard</a>
+          <a href="#communication">Messaging</a>
+        </section>
+        <section>
+          <h4>Contact</h4>
+          <a href="mailto:support@impastay.com">support@impastay.com</a>
+          <a href="tel:+18005550119">+1 (800) 555-0119</a>
+          <a href="#">Help Center</a>
+        </section>
+        <section>
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </section>
+      </div>
+      <p class="copyright">&copy; 2026 ImpaStay. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

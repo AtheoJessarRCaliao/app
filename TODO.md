@@ -1,0 +1,4 @@
+- [x] Add SYSTEMLOGO.jpg above title in index.html
+- [x] Style logo with fill behavior and curved sides in styles.css
+- [x] Increase title and subtitle sizes in styles.css
+- [x] Run landing page for verification
