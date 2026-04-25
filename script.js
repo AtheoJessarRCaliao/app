@@ -250,8 +250,13 @@ const initializeFeatureCarousel = (track) => {
 		track.classList.add("is-rotating");
 		activeCarouselIndex = (activeCarouselIndex + direction + items.length) % items.length;
 		updateCarousel();
-		window.setTimeout(() => track.classList.remove("is-rotating"), 320);
 	};
+
+	track.addEventListener("transitionend", (event) => {
+		if (event.propertyName === "transform") {
+			track.classList.remove("is-rotating");
+		}
+	});
 
 	const startAuto = () => {
 		if (autoTimer) {
